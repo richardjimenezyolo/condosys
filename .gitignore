@@ -1,0 +1,12 @@
+.DS_Store
+venv/
+
+# Django
+**/migrations/*.py
+**/migrations/*.pyc
+
+# PyCharm
+.idea/
+
+# Cache
+__pycache__
